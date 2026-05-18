@@ -16,7 +16,7 @@
       --surface: #161616;
       --border: #222222;
       --border-bright: #333333;
-      --text: #e8e8e8;
+      --text: #e8e8e8; 
       --muted: #666666;
       --accent: #e8ff47;
       --accent-dim: rgba(232, 255, 71, 0.08);
@@ -365,7 +365,7 @@
 
     #skills .skills-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 1px;
       background: var(--border);
       border: 1px solid var(--border);
@@ -496,6 +496,7 @@
       .project-num { display: none; }
       .project-links { flex-direction: row; }
       footer { padding: 20px 24px; flex-direction: column; gap: 8px; text-align: center; }
+      #skills .skills-grid { grid-template-columns: repeat(2, 1fr); }
     }
   </style>
 </head>
